@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+    <link rel="stylesheet" href="./output.css">
+    <link rel="icon" type="image/png" href="./img/logo-wow.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Les guides de Harldan</title>
+</head>
+<body class="bg-slate-950 h-screen w-screen overflow-hidden">
+    <header class="bg-slate-900 flex justify-between items-center text-white border-b-2 border-slate-600 ">
+        <a href="./index.html" class="flex items-center p-4 gap-4 hover:bg-slate-400 hover:text-slate-950 transition duration-300">            
+            <img class="w-16" src="./img/logo-wow.png" alt="">                       
+            <h1  class="text-xl font-bold">Les guides <br> de Harldan</h1>
+        </a>        
+        <article class="flex gap-6 text-lg pr-6">            
+            <a class="hover:text-sky-300 transition duration-300" href="./index.html">Accueil</a>
+            <a class="hover:text-sky-300 transition duration-300" href="./pages/guides.html">Guides de leveling</a>
+            <a class="hover:text-sky-300 transition duration-300" href="./pages/videos.html">Vidéos</a>
+            <a class="hover:text-sky-300 transition duration-300" href="./pages/contact.html">Contact</a>            
+        </article>        
+    </header>
+    <main class="text-slate-400">    
+        <section class="flex items-center justify-center border-b-2 border-slate-600 py-2"> 
+            <img class="w-52" src="./img/logo-ww.png" alt="">           
+            <h1 id="title" class="text-3xl font-bold w-44">Les guides de Harldan</h1>               
+        </section>   
+        <section class="flex justify-center text-2xl border-b-2 border-slate-600">                       
+            <a class="py-4 px-16 hover:bg-slate-400 hover:text-slate-950 transition duration-300" href="./index.html">Accueil</a>
+            <a class="py-4 px-16 hover:bg-slate-400 hover:text-slate-950 transition duration-300" href="./pages/guides.html">Guides de leveling</a>
+            <a class="py-4 px-16 hover:bg-slate-400 hover:text-slate-950 transition duration-300" href="./pages/videos.html">Vidéos</a>
+            <a class="py-4 px-16 hover:bg-slate-400 hover:text-slate-950 transition duration-300" href="./pages/contact.html">Contact</a>  
+        </section>
+        <section class="flex gap-12 mx-auto pt-16 w-3/5">
+            <img src="./img/bg.jpg" class="absolute -z-10 w-full left-0 top-0 opacity-10" alt="">
+            <article class="tab basis-1/2 border-2 border-slate-600 bg-slate-950">
+                <h2 class="p-2 bg-gray-900 border-b-2 border-slate-600 text-slate-300">Vidéo en vedette</h2>
+                <iframe class="mx-auto py-8" width="560" height="315" src="https://www.youtube.com/embed/jjb3QmA6qdg" title="Solo 1-80 World Record Speedrun in Under 3 Hours! (2:59:36)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </article>
+            <article class="tab basis-1/2 border-2 border-slate-600 bg-slate-950">
+                <h2 class="p-2 bg-gray-900 border-b-2 border-slate-600 text-slate-300">15 mai 2025</h2>
+                <p class="p-4">Tous les guides de leveling ont enfin été mis à jour ! Les guides 1-70 de l'Alliance et de la Horde ont été complétés par des textes et des vidéos, et le guide 70-80 d'il y a quelques mois est toujours d'actualité.</p>
+                <p class="p-4">Si vous voulez voir les mises à jour du guide dès qu'elles sont postées, rejoignez mon <a class="text-teal-600 hover:text-teal-300 transition duration-300" href="https://discord.gg/fBZEv5SA4N">serveur Discord</a>.</p>
+                <p class="p-4">Enfin, je suis toujours ouvert aux commentaires sur le site, alors n'hésitez pas à m'envoyer un message sur Discord si vous avez des commentaires ou des suggestions ! Mon tag Discord est "Harldan", et comme toujours, vous ne me dérangerez jamais en m'envoyant un message, car cela me fait généralement plaisir quand quelqu'un me contacte.</p>
+            </article>
+        </section> 
+    </main>
+    <footer class="text-white text-sm absolute bottom-0 text-center w-full pb-2">
+        <p>Ce site est une traduction ainsi qu'une mise en page du site de Harldan que l'on peut retrouver <a class="text-teal-600 hover:text-teal-300" href="https://www.harldan.com/index.html" target="_blank">ici</a>.</p>
+    </footer>   
+</body>
+
+<script src="./pages/main.js"></script>
+</html>

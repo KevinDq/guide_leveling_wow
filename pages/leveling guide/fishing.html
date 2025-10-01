@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../output.css">
+    <link rel="icon" type="image/png" href="../../img/logo-wow.png">     
+    <title>Concours de pêche</title>
+</head>
+<body class="bg-slate-950 h-screen w-screen overflow-x-hidden">
+    <header class="bg-slate-900 flex justify-between items-center text-white border-b-2 border-slate-600 ">
+        <a href="../../index.html" class="flex items-center p-4 gap-4 hover:bg-slate-400 hover:text-slate-950 transition duration-300">                
+            <img class="w-16" src="../../img/logo-wow.png" alt="">                       
+            <h1 class="text-xl font-bold">Les guides <br>de Harldan</h1>
+        </a>
+        <article class="flex gap-6 text-lg pr-8">            
+            <a class="hover:text-sky-300 transition duration-300" href="../../index.html">Accueil</a>
+            <a class="hover:text-sky-300 transition duration-300" href="../guides.html">Guides de leveling</a>
+            <a class="hover:text-sky-300 transition duration-300" href="../videos.html">Vidéos</a>
+            <a class="hover:text-sky-300 transition duration-300" href="../contact.html">Contact</a>            
+        </article>
+    </header> 
+    <main class="text-slate-400 flex">
+        <nav class="flex flex-col basis-[15%] border-r-4 border-slate-600 bg-slate-950 h-screen">            
+            <a href="../guides.html" class="py-4 text-xl text-center hover:bg-slate-400 hover:text-slate-950 transition duration-300">Instructions</a>                                       
+            <a href="./niveau_1_10.html" class="py-4 text-xl text-center hover:bg-slate-400 hover:text-slate-950 transition duration-300">Niveaux 1-10</a>
+            <a href="./niveau_10_70_H.html" class="py-4 text-xl text-center hover:bg-slate-400 hover:text-slate-950 transition duration-300">Niveaux 10-70 (Horde)</a>
+            <a href="./niveau_10_70_A.html" class="py-4 text-xl text-center hover:bg-slate-400 hover:text-slate-950 transition duration-300  ">Niveaux 10-70 (Alliance)</a>                         
+            <a href="./niveau_70_80_campain.html" class="py-4 text-xl text-center hover:bg-slate-400 hover:text-slate-950 transition duration-300">Niveaux 70-80 (Campagne)</a>
+            <a href="./niveau_70_80_aventure.html" class="py-4 text-xl text-center hover:bg-slate-400 hover:text-slate-950 transition duration-300">Niveaux 70-80 (Alts)</a>             
+            <a href="./old_characters.html" class="py-4 text-xl text-center hover:bg-slate-400 hover:text-slate-950 transition duration-300">Anciens personnages</a>
+            <a href="./preparation.html" class="py-4 text-xl text-center hover:bg-slate-400 hover:text-slate-950 transition duration-300">Préparation</a>    
+            <a href="./fishing.html" class="py-4 text-xl text-center bg-slate-900 border-y-2 border-slate-600">Concours de pêche</a>         
+            <a href="./divers.html" class="py-4 text-xl text-center hover:bg-slate-400 hover:text-slate-950 transition duration-300">Divers</a>
+        </nav>
+        <section class="basis-[85%] text-slate-300">
+            <img src="../../img/bg.jpg" class="absolute -z-10 w-full left-0 top-0 opacity-10" alt="">
+            <h1 class="text-3xl font-bold text-center p-4 border-b-2 border-slate-600">Concours de pêche de Strangleronce</h1>
+            <article class="flex p-4 gap-4 ">
+                <!-- Guide video -->
+                <article class="border-2 border-slate-600 bg-slate-950 p-6 basis-1/5">
+                    <h2 class="text-xl text-center pb-6">Guide du concours de pêche de Strangleronce</h2>
+                    <h3>Guide vidéo :</h3> 
+                    <iframe class="mx-auto pb-4" width="360" height="240" src="https://www.youtube.com/embed/UNAxTJwO0sc" title="Win the STV Fishing Extravaganza With ZERO Competition" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe> 
+                    <p><a href="https://youtu.be/y9qm-KXYVTU" class="text-amber-200 hover:text-amber-400 transition duration-300">Gagner le concours de pêche sur un tout nouveau compte WoW</a></p>                                           
+                </article > 
+                <!-- Onglets -->
+                <article class="border-2 border-slate-600 bg-slate-950 p-6 basis-4/5 mr-4">
+                    <!-- Titre des onglets -->                    
+                    <article class="flex border-b-2 border-slate-600 mb-4" id="tabs">
+                        <button class="tab-btn text-lg px-4 py-2 font-medium text-sky-600 border-b-2 border-sky-500" data-tab="step1">Règles</button>
+                        <button class="tab-btn text-lg px-4 py-2 font-medium text-slate-500 hover:text-sky-500 transition duration-100" data-tab="step2">Préparation</button>                
+                        <button class="tab-btn text-lg px-4 py-2 font-medium text-slate-500 hover:text-sky-500 transition duration-100" data-tab="step3">Stratégie</button>                
+                        <button class="tab-btn text-lg px-4 py-2 font-medium text-slate-500 hover:text-sky-500 transition duration-100" data-tab="step4">Conseils</button>                           
+                    </article>  
+                    <!-- Contenu des onglets -->
+                    <article class="text-slate-300" id="tab-contents">
+                        <!-- Onglet 1 -->
+                        <article class="tab-content" id="step1">                          
+                            <p><i>Mise à jour du 10/29/24 </i> Ce guide disposait auparavant de sa propre section sur le site web, mais je l'ai intégré à la catégorie « Guides de leveling ». Je n'ai apporté aucune modification à ce guide depuis la sortie de Dragonflight, et les informations qu'il contient restent pertinentes pour le tournoi de pêche actuel. À l'avenir, je pourrais ajouter une section « Préparation à la progression » plus détaillée au site web (à confirmer), auquel cas ce guide sera déplacé.
+                            </p>
+                            <br>
+                            <h2 class="text-xl font-bold">Règles du concours de pêche de Strangleronce</h2>
+                            <br>
+                            <p>
+                                Avant de parler de stratégie ou de préparation, il est important d'expliquer le fonctionnement du concours de pêche de Strangleronce. Tous les dimanches à 14h00, un PNJ nommé <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/npc=15077/riggle-perchapp%C3%A2t">Riggle Perchappât</a> envoie une annonce à travers la vallée de Strangleronce, ce qui marque le début du tournoi de pêche. À ce moment-là, une <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/quest=44765/concours-de-p%C3%AAche-de-strangleronce">quête mondiale</a> s'activera dans la zone et vous demandera de collecter 40 <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/item=19807/courbine">Courbines</a>. Ces poissons ont une chance d'être pêchés dans n'importe quel bassin du <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/zone=33/strangleronce-septentrionale">nord</a> ou du <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/zone=5287/cap-strangleronce">sud</a> de la vallée de Strangleronce, et une fois que vous aurez ramené les 40 poissons, vous devrez vous rendre rapidement à Riggle Perchappât à Baie-du-Butin afin de rendre vos poissons et de terminer la quête. Comme indiqué précédemment, seuls les 50 premiers joueurs de chaque région pourront remettre leurs courbines et recevoir un prix, il vous faudra donc être prévoyant si vous voulez battre la concurrence. 
+                            </p>
+                        </article> 
+                        <!-- Onglet 2   -->
+                        <article class="tab-content hidden" id="step2">
+                            <h2 class="text-xl font-bold">Préparation</h2>
+                            <br> 
+                            <p>Bien qu'il existe une multitude d'éléments ou de compétences que vous pouvez préparer et qui vous donneront théoriquement un avantage dans la compétition, certains sont plus importants que d'autres. Si vous voulez avoir une chance sérieuse de gagner, vous DEVEZ suivre les étapes suivantes :</p>                           
+                            <ul class="list-disc list-inside">
+                                <li class="py-2">Avoir débloquer <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/spell=90265/ma%C3%AEtre-cavalier">Maître cavalier</a>, ce qui implique d'être au minimum niveau 40. C'est essentiel pour réduire le temps de déplacement entre les bassins de pêche.</li>
+                                <li class="py-2">Augmentez votre compétence de pêche classique à 300. Une compétence de pêche plus élevée augmente vos chances de pêcher des courbines, vous devez donc vous assurer que votre niveau de compétence de base est au maximum.</li>
+                                <li class="py-2">Réglez votre pierre de foyer sur <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/npc=6807/aubergiste-t%C3%B4lardier">Baie-du-butin</a>. Cela vous permet de vous téléporter rapidement vers Riggle Perchappât dès que vous obtenez les 40 poissons.</li>
+                                <li class="py-2">Apprenez la compétence <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/spell=43308/d%C3%A9couverte-de-poissons">Découverte de poissons</a>. Cette compétence est enseignée par le <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/item=34109/journal-d%C3%A9tremp%C3%A9">Journal détrempé</a>, un objet rare qui tombe des coffres ou des caisses que vous trouverez en pêchant. Ces boîtes peuvent techniquement être pêchées dans des bassins normaux, mais elles ont BEAUCOUP plus de chances de tomber dans des débris d'épaves tels que les <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/object=180662/d%C3%A9bris-de-go%C3%A9lette">Débris de goélette</a> . D'après mon expérience, les meilleures zones pour farmer les débris sont les Paluns, la Vallée de Strangleronce et le Marécage de Zangar. Cependant, si vous vous préparez pour le tournoi en partant de zéro, je vous recommande de pêcher dans les Paluns ou dans la Vallée de Strangleronce, car cela vous permet de monter de niveau dans votre compétence de pêche classique, faisant ainsi d'une pierre deux coups. J'ai également entendu dire que le Journal pouvait être pêché directement dans les bassins des zones d'extension récentes, mais je ne peux pas le confirmer moi-même.</li>
+                            </ul>
+                            <br>
+                            <p>Bien que ces étapes soient techniquement les seules dont vous ayez besoin pour gagner le tournoi de pêche, il y a quelques autres objets et consommables que vous pouvez préparer pour augmenter vos chances. Un consommable très utile qui devrait être facile à obtenir est l'<a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/item=8827/%C3%A9lixir-de-marche-sur-leau">Élixir de marche sur l'eau</a>. Il vous permettra de pêcher en vous tenant directement au-dessus de l'eau, ce qui vous évitera de perdre du temps à trouver l'endroit idéal pour vous tenir sur le rivage. Les chamans et les chevaliers de la mort peuvent utiliser respectivement la <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/spell=546/marche-sur-l-eau">Marche sur l'eau</a> et le <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/spell=3714/passage-de-givre">Passage de givre</a>, ce qui signifie qu'ils n'ont pas besoin d'acheter ces élixirs.</p>
+                            <br>
+                            <p>Un autre consommable important pour le tournoi de pêche est la <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/item=34832/brune-du-capitaine-rumsey">Brune du capitaine Rumsey</a>. Elle peut être achetée à un prix relativement bas à l'hôtel des ventes, et sa consommation vous confère 5 compétences de pêche supplémentaires pendant 3 minutes. La durée de ce buff peut s'accumuler jusqu'à 15 minutes, je vous recommande donc d'en boire 5 juste avant le début du tournoi de pêche. Les deux derniers objets que vous voudrez obtenir sont l'<a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/item=50816/enchantement-de-gants-p%C3%AAcheur">enchantement de gant de pêcheur</a> et une paire de gants de niveau d'objet 50 ou inférieur. Cet enchantement vous donnera un +5 supplémentaire à votre compétence de pêche, mais comme il a une condition d'ilvl, vous devrez utiliser l'enchantement sur ces gants de niveau d'objet 50.</p>
+                        </article>  
+                        <!-- Onglet 3   -->
+                        <article class="tab-content hidden" id="step3">
+                            <h2 class="text-xl font-bold">Stratégie</h2>
+                            <img src="../../img/Map.png" alt="Northern Stranglethorn Map" style="float:right;width:325px;height:275px;padding:25px;">
+                            <br>
+                            <p>Il est enfin temps de parler de la stratégie à adopter pour le concours de pêche de Strangleronce. Si vous suivez ces étapes, vos chances de gagner augmenteront considérablement. La première chose que je vais aborder est l'endroit où vous devez pêcher, car je suis sûr que c'est la principale question que tout le monde se pose. La réponse courte est que le lac Nazferiti et ses rivières voisines sont les meilleurs endroits pour pêcher en raison de la forte densité de bassins dans la région. La réponse longue est que, puisque tout le monde sait déjà que c'est le meilleur endroit, il y a des chances qu'il soit extrêmement fréquenté, ce qui n'en fera plus un endroit efficace pour pêcher. Peu avant le début du tournoi, vous devez survoler le lac Nazferiti pour vérifier s'il y a d'autres joueurs, et s'il est pratiquement vide, vous pouvez y pêcher sans problème. Cependant, si cette zone est envahie par d'autres joueurs, vous devriez visiter d'autres zones de la vallée de Strangletronce jusqu'à ce que vous trouviez un endroit vide. Il est toujours préférable de pêcher seul dans une zone vide que de se battre avec d'autres joueurs pour un endroit intéressant.</p>
+                            <br>
+                            <p>En effet, j'ai pu pêcher dans le lac Nazferiti pendant toute la durée du concours sans rencontrer d'autre joueur ; tout ce que j'ai eu à faire, c'est d'activer le Temps de Chromie. Si vous regardez ma chaîne depuis un certain temps, vous savez probablement déjà de quoi je parle, mais au cas où vous ne le sauriez pas, le Chromie Time est bien plus qu'un simple système de mise à niveau des alts. Lorsque vous entrez dans le Temps de Chromie, vous passez dans une version complètement différente du monde que seuls les personnages de bas niveau peuvent pénétrer normalement. Cependant, si vous utilisez la fonction de synchronisation des partis, il est possible de faire passer votre personnage principal dans le Temps de Chromie, ce qui vous permet de pêcher dans la vallée de Strangletronce sans aucune concurrence. Si vous voulez plus d'informations sur la façon d'utiliser facilement la synchronisation de groupe pour faire entrer votre personnage principal dans le Temps de Chromie, j'ai une vidéo intégrée ci-dessous qui aborde tous les détails importants.</p>
+                            <iframe width="360" height="240" src="https://www.youtube.com/embed/75J4FIH_CP8" title="How To Farm Rare Mounts With ZERO Competition" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                            <p>Bien que cette astuce augmente considérablement vos chances de remporter le tournoi, puisque vous pouvez pêcher avec infiniment moins de concurrence, elle présente quelques inconvénients notables. Chaque fois que votre personnage principal passe en Temps de  Chromie, son niveau et ses statistiques sont ramenés à 60. Cela signifie que les monstres à proximité s'en prendront à vous si vous vous en approchez de trop près, et si vous ne faites pas attention, vous risquez d'interrompre votre pêche. L'autre problème du Temps de  Chromie est que, pour une raison inconnue, il désactive toutes les cannes à pêche, y compris les leurres actifs. En supposant que vous disposiez d'une canne, d'une ligne et d'un leurre parfaits, cela équivaut à une perte de 31 compétences de pêche, ce qui est un bonus assez important. Cela dit, j'ai quand même réussi à pêcher un poisson savoureux moucheté à presque chaque lancer lorsque j'étais dans le Temps de Chromie, donc la différence de compétence n'a pas beaucoup d'importance. </p>
+                        </article>  
+                        <!-- Onglet 4   -->
+                        <article class="tab-content hidden" id="step4">
+                            <h2 class="text-xl font-bold">Conseils</h2>
+                            <br>                            
+                            <p>Le dernier conseil que je vais vous donner dans ce guide est un peu plus spécialisé, et c'est de participer au tournoi de pêche en tant que Tauren de Haut-Roc. En effet, l'une de leurs capacités raciales, <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://www.wowhead.com/fr/spell=255656/faut-pas-g%C3%A2cher">Faut pas gâcher</a>, a une chance de procurer des courbines supplémentaires. La probabilité que cela se produise n'est pas incroyablement élevée, donc jouer en tant que Tauren de Haut-Roc ne vous donne qu'un avantage marginal par rapport à tous les autres. Cela dit, si votre seul objectif est d'obtenir l'Anneau du terrible pirate, il peut être intéressant de faire monter en niveau un alt tauren de Haut-Roc, juste pour avoir ce petit avantage supplémentaire sur la concurrence.</p>
+                            <br>
+                            <p>Enfin, si vous voulez avoir une idée complète de ce qui vous attend pendant le tournoi, j'ai récemment terminé un parcours de leveling sur un nouveau compte WoW où j'ai atteint le niveau 40 et j'ai utilisé ce personnage pour gagner le concours de pêche de Strangletronce. La vidéo a été très amusante à enregistrer, mais elle présente également de nombreux conseils utiles sur la façon de se préparer à la compétition de pêche et de la remporter. Si cela vous intéresse, vous pouvez trouver la vidéo <a class="text-amber-200 hover:text-amber-400 transition duration-300" href="https://youtu.be/y9qm-KXYVTU">ici</a>.</p>
+                        </article>  
+                    </article>
+                </article>
+            </article>            
+        </section>
+    </main>
+    <script src="../main.js"></script>
+    <script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+    <script src="https://wow.zamimg.com/js/tooltips.js"></script>
+</body>
+</html>
